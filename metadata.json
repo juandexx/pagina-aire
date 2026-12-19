@@ -1,0 +1,6 @@
+{
+  "name": "Ymir Refrigeraciones",
+  "description": "Técnico matriculado en instalación, mantenimiento y reparación de aires acondicionados domésticos y del automotor en Río Cuarto y alrededores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
